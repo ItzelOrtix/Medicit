@@ -1,5 +1,7 @@
 # Medicit: agenda médica para consultorios
 
+![Pantalla de inicio de sesión de Medicit](https://raw.githubusercontent.com/ItzelOrtix/Portfolio/main/Medicit.jpeg)
+
 Sistema web para gestionar citas médicas en consultorios y clínicas con varios médicos. Los pacientes agendan en línea según la disponibilidad real de cada médico, los médicos administran su horario y sus pacientes, y el administrador gestiona médicos, especialidades y citas.
 
 > Proyecto en equipo (Medikitos) desarrollado en el Instituto Tecnológico de Oaxaca.
